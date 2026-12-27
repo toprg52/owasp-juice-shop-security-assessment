@@ -1,6 +1,6 @@
-# Web Application Security Assessment — OWASP Juice Shop
+# OWASP Juice Shop — Web Application Penetration Test Report
 
-**Author:** Ryan Gupta
+**Author:** Ryan Gupta  
 **Role:** Security Researcher / Penetration Tester
 
 ## Overview
