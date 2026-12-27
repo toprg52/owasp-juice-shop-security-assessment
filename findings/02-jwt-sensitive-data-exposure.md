@@ -27,4 +27,4 @@ Never include password hashes or other sensitive fields in JWT payloads — only
 
 ## Evidence
 
-- `screenshots/05-jwt-decoder-password-hash.png` — Burp Decoder showing the decoded payload with the password hash
+![Burp Decoder showing the decoded payload with the password hash](../screenshots/05-jwt-decoder-password-hash.png)

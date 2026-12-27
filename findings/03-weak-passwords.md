@@ -36,7 +36,7 @@ Enforce strong password policies, implement account lockout or exponential backo
 
 ## Evidence
 
-- `screenshots/06-intruder-bruteforce-results.png` — Intruder results showing the successful 200 OK
-- `screenshots/07-intruder-response-detail.png` — response detail confirming login success
-- `screenshots/08-mcsafesearch-login-form.png` — login attempt with OSINT-derived password
-- `screenshots/09-mcsafesearch-logged-in.png` — confirmed login
+![Intruder results showing the successful 200 OK](../screenshots/06-intruder-bruteforce-results.png)
+![response detail confirming login success](../screenshots/07-intruder-response-detail.png)
+![login attempt with OSINT-derived password](../screenshots/08-mcsafesearch-login-form.png)
+![confirmed login](../screenshots/09-mcsafesearch-logged-in.png)

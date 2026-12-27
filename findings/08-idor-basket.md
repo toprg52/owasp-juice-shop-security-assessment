@@ -27,4 +27,4 @@ Enforce object-level authorization on every request — verify server-side that 
 
 ## Evidence
 
-- `screenshots/18-idor-basket-request-response.png` — Repeater request/response for `/basket/2`
+![Repeater request/response for `/basket/2`](../screenshots/18-idor-basket-request-response.png)

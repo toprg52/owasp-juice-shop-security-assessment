@@ -33,7 +33,7 @@ Use parameterized queries / prepared statements, or an ORM's safe query builder,
 
 ## Evidence
 
-- `screenshots/01-login-form-baseline.png` — normal login page
-- `screenshots/02-sqli-repeater-request-response.png` — Repeater request/response showing 200 OK
-- `screenshots/03-sqli-decoded-jwt-admin.png` — decoded JWT showing admin email
-- `screenshots/04-sqli-logged-in-browser.png` — logged in as admin in the browser
+![normal login page](../screenshots/01-login-form-baseline.png)
+![Repeater request/response showing 200 OK](../screenshots/02-sqli-repeater-request-response.png)
+![decoded JWT showing admin email](../screenshots/03-sqli-decoded-jwt-admin.png)
+![logged in as admin in the browser](../screenshots/04-sqli-logged-in-browser.png)

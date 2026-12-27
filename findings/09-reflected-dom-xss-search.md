@@ -33,4 +33,4 @@ Sanitize and HTML-encode all user input before rendering it in the DOM. Apply a 
 
 ## Evidence
 
-- `screenshots/19-dom-xss-alert.png` — alert firing with payload visible in the URL
+![alert firing with payload visible in the URL](../screenshots/19-dom-xss-alert.png)

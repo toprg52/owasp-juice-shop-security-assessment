@@ -28,5 +28,5 @@ Enforce authorization checks server-side for every sensitive endpoint regardless
 
 ## Evidence
 
-- `screenshots/16-debugger-admin-route.png` — JavaScript source showing the discovered route
-- `screenshots/17-admin-panel-access.png` — live admin panel with user list and feedback
+![JavaScript source showing the discovered route](../screenshots/16-debugger-admin-route.png)
+![live admin panel with user list and feedback](../screenshots/17-admin-panel-access.png)

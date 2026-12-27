@@ -34,5 +34,5 @@ Never trust client-supplied headers (such as `True-Client-IP` or `X-Forwarded-Fo
 
 ## Evidence
 
-- `screenshots/20-persistent-xss-header-request.png` — intercepted request with header added
-- `screenshots/21-persistent-xss-alert-confirmed.png` — alert firing with in-app confirmation banner
+![intercepted request with header added](../screenshots/20-persistent-xss-header-request.png)
+![alert firing with in-app confirmation banner](../screenshots/21-persistent-xss-alert-confirmed.png)

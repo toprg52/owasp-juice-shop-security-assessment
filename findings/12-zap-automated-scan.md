@@ -27,5 +27,5 @@ Set `Content-Security-Policy`, `X-Frame-Options`, and `X-Content-Type-Options` h
 
 ## Evidence
 
-- `screenshots/24-zap-alerts-list-1.png` — ZAP alerts list (first half)
-- `screenshots/25-zap-alerts-list-2.png` — ZAP alerts list (second half)
+![ZAP alerts list (first half)](../screenshots/24-zap-alerts-list-1.png)
+![ZAP alerts list (second half)](../screenshots/25-zap-alerts-list-2.png)

@@ -29,5 +29,5 @@ Avoid using security questions as the sole account-recovery mechanism. Use time-
 
 ## Evidence
 
-- `screenshots/10-password-reset-form.png` — reset form with security question
-- `screenshots/11-logged-in-as-jim.png` — confirmed account access after reset
+![reset form with security question](../screenshots/10-password-reset-form.png)
+![confirmed account access after reset](../screenshots/11-logged-in-as-jim.png)

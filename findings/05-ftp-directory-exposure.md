@@ -31,5 +31,5 @@ Disable directory listing on the web server, move all internal/confidential file
 
 ## Evidence
 
-- `screenshots/12-ftp-directory-listing.png` — full directory listing
-- `screenshots/13-acquisitions-md-content.png` — confidential document content
+![full directory listing](../screenshots/12-ftp-directory-listing.png)
+![confidential document content](../screenshots/13-acquisitions-md-content.png)

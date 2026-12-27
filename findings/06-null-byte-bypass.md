@@ -33,5 +33,5 @@ Do not rely on filename/extension string matching for access control. Sanitize a
 
 ## Evidence
 
-- `screenshots/14-bak-403-before.png` — 403 error on direct request
-- `screenshots/15-bak-nullbyte-bypass-success.png` — successful download via null byte bypass
+![403 error on direct request](../screenshots/14-bak-403-before.png)
+![successful download via null byte bypass](../screenshots/15-bak-nullbyte-bypass-success.png)

@@ -35,5 +35,5 @@ Sanitize and HTML-encode all URL parameters before rendering them in the DOM. Va
 
 ## Evidence
 
-- `screenshots/22-track-result-baseline.png` — legitimate tracking page
-- `screenshots/23-reflected-xss-track-result.png` — alert firing with payload in URL
+![legitimate tracking page](../screenshots/22-track-result-baseline.png)
+![alert firing with payload in URL](../screenshots/23-reflected-xss-track-result.png)
